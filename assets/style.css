@@ -316,3 +316,17 @@ section.mist{background:var(--mist)}
 .proof b{font-family:var(--display,inherit);font-size:clamp(20px,2.3vw,28px);line-height:1.15;font-weight:700}
 .proof span{font-size:15px}
 @media(max-width:760px){.proof .wrap{grid-template-columns:1fr}.proof .wrap>div,.proof .wrap>div+div{padding:20px 0;border-left:0}.proof .wrap>div+div{border-top:1px solid rgba(18,18,18,.25)}}
+
+/* WhatsApp: barra fixa no celular + nota do Google nas LPs */
+.wa span{display:none}
+.lp-hero .gbp{margin-top:22px;font-size:14.5px}
+.lp-hero .gbp a{color:#d7d7da;text-decoration:none;border-bottom:1px solid rgba(255,255,255,.3)}
+.lp-hero .gbp a:hover{color:var(--yellow)}
+@media(max-width:760px){
+ .wa{left:0;right:0;bottom:0;width:auto;height:58px;border-radius:0;display:flex;align-items:center;justify-content:center;gap:10px;padding-bottom:env(safe-area-inset-bottom);box-shadow:0 -8px 24px rgba(0,0,0,.2);font-weight:700;color:#fff;text-decoration:none;font-size:16px}
+ .wa span{display:inline}
+ .wa svg{width:26px;height:26px}
+ body{padding-bottom:58px}
+ .cookie{bottom:70px}
+}
+@media(max-width:760px){.cookie{flex-direction:column;align-items:flex-start;gap:12px;left:12px;right:12px}.cookie .btn{padding:9px 18px}}
